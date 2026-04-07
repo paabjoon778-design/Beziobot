@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>골드 클릭커</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+    <!-- 헤더 -->
+    <header>
+      <h1>⚔️ 골드 클릭커</h1>
+      <div id="stats">
+        <span id="gold-display">골드: <strong>0</strong></span>
+        <span id="gps-display">초당 골드: <strong>0</strong></span>
+        <span id="total-display">총 획득: <strong>0</strong></span>
+      </div>
+      <div id="header-actions">
+        <button id="btn-save" class="action-btn">💾 저장</button>
+        <button id="btn-reset" class="action-btn danger">🗑 초기화</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 클릭 영역 -->
+      <section id="clicker-section">
+        <div id="click-area">
+          <button id="click-btn">
+            <span id="coin-icon">🪙</span>
+          </button>
+          <p id="click-power-label">클릭당 <strong id="click-power">1</strong> 골드</p>
+        </div>
+
+        <!-- 업그레이드 목록 -->
+        <div id="upgrades-panel">
+          <h2>⬆️ 업그레이드</h2>
+          <div id="upgrades-list"></div>
+        </div>
+      </section>
+
+      <!-- 건물 구매 영역 -->
+      <section id="buildings-section">
+        <h2>🏗 건물</h2>
+        <div id="buildings-list"></div>
+      </section>
+    </main>
+
+    <!-- 플로팅 숫자 컨테이너 -->
+    <div id="floats"></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
